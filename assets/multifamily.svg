@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 412" fill="none" stroke="#24425a" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<pattern id="brick" width="15" height="8" patternUnits="userSpaceOnUse">
+<rect width="15" height="8" fill="#faf9f5" stroke="none"/>
+<path d="M0 0h15M0 4h15M4 0v4M12 4v4" stroke="#d3cabc" stroke-width=".6"/>
+</pattern>
+<pattern id="steps" width="5" height="4" patternUnits="userSpaceOnUse">
+<rect width="5" height="4" fill="#faf9f5" stroke="none"/>
+<path d="M0 1h5"/>
+</pattern>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse">
+<rect width="6" height="6" fill="#e0e6e8" stroke="none"/>
+<path d="M0 6l6 -6" stroke="#acb8bf"/>
+</pattern>
+<g id="window">
+<rect x="0" y="0" width="22" height="43" fill="#faf9f5" />
+<rect x="3" y="3" width="16" height="37" fill="url(#hatch)" />
+<path d="M11 3V40M3 20H19M3 23H19M-2 44H24" />
+<rect x="-3" y="44" width="28" height="3" fill="#efe4d4" />
+<rect x="-2" y="-3" width="26" height="4" fill="#efe4d4" />
+<rect x="-4" y="-5" width="30" height="2" fill="#faf9f5" />
+</g>
+<g id="arch">
+<rect x="0" y="0" width="22" height="43" fill="#faf9f5" />
+<rect x="3" y="3" width="16" height="37" fill="url(#hatch)" />
+<path d="M11 3V40M3 20H19M3 23H19M-2 44H24" />
+<rect x="-3" y="44" width="28" height="3" fill="#efe4d4" />
+<path d="M-3 0Q11 -15 25 0V3H-3Z" fill="#efe4d4"/>
+<path d="M1 0Q11 -8 21 0M9 -8H13L12 -3H10Z" />
+</g>
+<g id="elm">
+<path d="M0 0V-34M0 -8Q1 -35 -10 -59M0 -26Q2 -47 17 -69M-4 -42l-13 -9M8 -56l10 -4" stroke-width="2"/>
+<path d="M-8 -23q-16 2 -15 -13q-16 -5 -10 -20q-9 -9 2 -21q-2 -19 15 -20q4 -16 18 -11q10 -1 13 12q18 -4 16 15q14 3 8 20q9 15 -7 20q0 18 -21 16Q0 -27 -8 -23Z" fill="#faf9f5"/>
+<path d="M-25 -64q-5 -11 5 -13q-3 -8 8 -10M-17 -44q-8 -1 -8 -10M4 -92q12 0 10 8M13 -79q10 -1 10 9M16 -38q10 -1 10 -12M-1 0L0 -64M0 -37Q5 -50 19 -58M0 -48Q-4 -60 -16 -66M0 -53Q-1 -65 8 -74M-8 -60l-1 -11M8 -50l2 -11" />
+</g>
+</defs>
+<circle cx="403" cy="104" r="55" stroke="#b68956" opacity=".8"/>
+<path d="M21 114H139M43 107H85M400 83H556M492 77H588M4 120H48M233 34H292M291 26H320M457 124H520" stroke="#b68956" opacity=".65"/>
+<g opacity=".25">
+<path d="M0 328V214H29V180H80V238H108V155H147V324M435 326V210H480V181H527V227H572V200H598V326" />
+<path d="M38 180v-6h29v6M58 174v-21M487 181v-6h17v6M492 175v-12" />
+<path d="M34 190v125M40 190v125M46 190v125M52 190v125M58 190v125M64 190v125M70 190v125M76 190v125M485 190v125M491 190v125M497 190v125M503 190v125M509 190v125M515 190v125M521 190v125" />
+</g>
+<g transform="translate(64 157)">
+<rect x="108" y="-26" width="15" height="26" fill="url(#brick)" />
+<rect x="106" y="-29" width="19" height="4" fill="#faf9f5" />
+<rect x="0" y="0" width="131" height="221" fill="url(#brick)" />
+<rect x="0" y="12" width="5" height="209" fill="#faf9f5" />
+<rect x="126" y="12" width="5" height="209" fill="#faf9f5" />
+<rect x="-3" y="-1" width="137" height="14" fill="#efe4d4" />
+<rect x="-6" y="-6" width="143" height="5" fill="#faf9f5" />
+<rect x="-1" y="13" width="133" height="3" fill="#faf9f5" />
+<rect x="0" y="193" width="131" height="28" fill="#e0e6e8" />
+<rect x="1" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="11" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="21" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="31" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="41" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="51" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="61" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="71" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="81" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="91" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="101" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="111" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="121" y="1" width="4" height="8" fill="#faf9f5" />
+<use href="#window" x="16" y="27" />
+<use href="#window" x="55" y="27" />
+<use href="#window" x="94" y="27" />
+<g transform="translate(0 27)">
+<rect x="8" y="33" width="115" height="15" fill="none" />
+<rect x="6" y="48" width="119" height="4" fill="#efe4d4" />
+<path d="M11 33v15M15 33v15M19 33v15M23 33v15M27 33v15M31 33v15M35 33v15M39 33v15M43 33v15M47 33v15M51 33v15M55 33v15M59 33v15M63 33v15M67 33v15M71 33v15M75 33v15M79 33v15M83 33v15M87 33v15M91 33v15M95 33v15M99 33v15M103 33v15M107 33v15M111 33v15M115 33v15M119 33v15" />
+</g>
+<use href="#window" x="16" y="92" />
+<use href="#window" x="55" y="92" />
+<use href="#window" x="94" y="92" />
+<rect x="0" y="145" width="131" height="2" fill="#efe4d4" />
+<use href="#arch" x="55" y="157" />
+<rect x="55" y="201" width="22" height="13" fill="url(#hatch)" />
+<use href="#arch" x="94" y="157" />
+<rect x="94" y="201" width="22" height="13" fill="url(#hatch)" />
+<rect x="10" y="138" width="34" height="54" fill="#faf9f5" />
+<rect x="14" y="142" width="26" height="50" fill="#24425a" />
+<rect x="16" y="145" width="22" height="9" fill="#efe4d4" />
+<rect x="7" y="134" width="40" height="5" fill="#efe4d4" />
+<rect x="4" y="131" width="46" height="3" fill="#faf9f5" />
+<rect x="9" y="192" width="36" height="29" fill="url(#steps)" />
+<path d="M17 -62h8v18h-8ZM29 -62h8v18h-8ZM17 -40h8v7h-8ZM29 -40h8v7h-8Z" transform="translate(0 221)" stroke="#faf9f5"/>
+<path d="M4 0v-16l5 -24v22L4 0M50 0v-16l-5 -24v22L50 0M4 -16h4M46 -16h4" transform="translate(0 221)"/>
+</g>
+<g transform="translate(198 92)">
+<rect x="147" y="-26" width="15" height="26" fill="url(#brick)" />
+<rect x="145" y="-29" width="19" height="4" fill="#faf9f5" />
+<rect x="0" y="0" width="170" height="286" fill="url(#brick)" />
+<rect x="0" y="12" width="5" height="274" fill="#faf9f5" />
+<rect x="165" y="12" width="5" height="274" fill="#faf9f5" />
+<rect x="-3" y="-1" width="176" height="14" fill="#efe4d4" />
+<rect x="-6" y="-6" width="182" height="5" fill="#faf9f5" />
+<rect x="-1" y="13" width="172" height="3" fill="#faf9f5" />
+<rect x="0" y="258" width="170" height="28" fill="#e0e6e8" />
+<rect x="1" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="11" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="21" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="31" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="41" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="51" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="61" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="71" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="81" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="91" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="101" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="111" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="121" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="131" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="141" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="151" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="161" y="1" width="4" height="8" fill="#faf9f5" />
+<use href="#arch" x="16" y="27" />
+<use href="#arch" x="55" y="27" />
+<use href="#arch" x="94" y="27" />
+<use href="#arch" x="133" y="27" />
+<rect x="0" y="80" width="170" height="2" fill="#efe4d4" />
+<use href="#window" x="16" y="92" />
+<use href="#window" x="55" y="92" />
+<use href="#window" x="94" y="92" />
+<use href="#window" x="133" y="92" />
+<g transform="translate(0 92)">
+<rect x="8" y="33" width="154" height="15" fill="none" />
+<rect x="6" y="48" width="158" height="4" fill="#efe4d4" />
+<path d="M11 33v15M15 33v15M19 33v15M23 33v15M27 33v15M31 33v15M35 33v15M39 33v15M43 33v15M47 33v15M51 33v15M55 33v15M59 33v15M63 33v15M67 33v15M71 33v15M75 33v15M79 33v15M83 33v15M87 33v15M91 33v15M95 33v15M99 33v15M103 33v15M107 33v15M111 33v15M115 33v15M119 33v15M123 33v15M127 33v15M131 33v15M135 33v15M139 33v15M143 33v15M147 33v15M151 33v15M155 33v15M159 33v15" />
+</g>
+<use href="#window" x="16" y="157" />
+<use href="#window" x="55" y="157" />
+<use href="#window" x="94" y="157" />
+<use href="#window" x="133" y="157" />
+<rect x="0" y="210" width="170" height="2" fill="#efe4d4" />
+<use href="#arch" x="55" y="222" />
+<rect x="55" y="266" width="22" height="13" fill="url(#hatch)" />
+<use href="#arch" x="94" y="222" />
+<rect x="94" y="266" width="22" height="13" fill="url(#hatch)" />
+<use href="#arch" x="133" y="222" />
+<rect x="133" y="266" width="22" height="13" fill="url(#hatch)" />
+<rect x="10" y="203" width="34" height="54" fill="#faf9f5" />
+<rect x="14" y="207" width="26" height="50" fill="#24425a" />
+<rect x="16" y="210" width="22" height="9" fill="#efe4d4" />
+<rect x="7" y="199" width="40" height="5" fill="#efe4d4" />
+<rect x="4" y="196" width="46" height="3" fill="#faf9f5" />
+<rect x="9" y="257" width="36" height="29" fill="url(#steps)" />
+<path d="M17 -62h8v18h-8ZM29 -62h8v18h-8ZM17 -40h8v7h-8ZM29 -40h8v7h-8Z" transform="translate(0 286)" stroke="#faf9f5"/>
+<path d="M4 0v-16l5 -24v22L4 0M50 0v-16l-5 -24v22L50 0M4 -16h4M46 -16h4" transform="translate(0 286)"/>
+</g>
+<g transform="translate(369 157)">
+<rect x="147" y="-26" width="15" height="26" fill="url(#brick)" />
+<rect x="145" y="-29" width="19" height="4" fill="#faf9f5" />
+<rect x="0" y="0" width="170" height="221" fill="url(#brick)" />
+<rect x="0" y="12" width="5" height="209" fill="#faf9f5" />
+<rect x="165" y="12" width="5" height="209" fill="#faf9f5" />
+<rect x="-3" y="-1" width="176" height="14" fill="#efe4d4" />
+<rect x="-6" y="-6" width="182" height="5" fill="#faf9f5" />
+<rect x="-1" y="13" width="172" height="3" fill="#faf9f5" />
+<rect x="0" y="193" width="170" height="28" fill="#e0e6e8" />
+<rect x="1" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="11" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="21" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="31" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="41" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="51" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="61" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="71" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="81" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="91" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="101" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="111" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="121" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="131" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="141" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="151" y="1" width="4" height="8" fill="#faf9f5" />
+<rect x="161" y="1" width="4" height="8" fill="#faf9f5" />
+<use href="#window" x="16" y="27" />
+<use href="#window" x="55" y="27" />
+<use href="#window" x="94" y="27" />
+<use href="#window" x="133" y="27" />
+<rect x="0" y="80" width="170" height="2" fill="#efe4d4" />
+<use href="#arch" x="16" y="92" />
+<use href="#arch" x="55" y="92" />
+<use href="#arch" x="94" y="92" />
+<use href="#arch" x="133" y="92" />
+<rect x="0" y="145" width="170" height="2" fill="#efe4d4" />
+<use href="#arch" x="55" y="157" />
+<rect x="55" y="201" width="22" height="13" fill="url(#hatch)" />
+<use href="#arch" x="94" y="157" />
+<rect x="94" y="201" width="22" height="13" fill="url(#hatch)" />
+<use href="#arch" x="133" y="157" />
+<rect x="133" y="201" width="22" height="13" fill="url(#hatch)" />
+<rect x="10" y="138" width="34" height="54" fill="#faf9f5" />
+<rect x="14" y="142" width="26" height="50" fill="#24425a" />
+<rect x="16" y="145" width="22" height="9" fill="#efe4d4" />
+<rect x="7" y="134" width="40" height="5" fill="#efe4d4" />
+<rect x="4" y="131" width="46" height="3" fill="#faf9f5" />
+<rect x="9" y="192" width="36" height="29" fill="url(#steps)" />
+<path d="M17 -62h8v18h-8ZM29 -62h8v18h-8ZM17 -40h8v7h-8ZM29 -40h8v7h-8Z" transform="translate(0 221)" stroke="#faf9f5"/>
+<path d="M4 0v-16l5 -24v22L4 0M50 0v-16l-5 -24v22L50 0M4 -16h4M46 -16h4" transform="translate(0 221)"/>
+</g>
+<use href="#elm" x="59" y="378" />
+<use href="#elm" x="354" y="378" />
+<use href="#elm" x="533" y="378" />
+<path d="M0 379H600M38 384H563M100 391H409M34 391H78M428 391H580M194 398H345M422 398H481" stroke-width="1.4"/>
+</svg>
